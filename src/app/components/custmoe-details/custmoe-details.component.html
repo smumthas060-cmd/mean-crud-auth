@@ -1,0 +1,25 @@
+<div class="signup-container">
+  <div class="signup-form">
+    <h2>Customer Details</h2>
+
+    <div *ngIf="customer">
+      <p>
+        <label class="fw-bold">Name:</label><br />
+        {{ customer.name }}
+      </p>
+      <p>
+        <label class="fw-bold">Email:</label><br />
+        {{ customer.email }}
+      </p>
+      <p>
+        <label class="fw-bold">Phone:</label><br />
+        {{ customer.phone }}
+      </p>
+    </div>
+
+    <div style="margin-top: 1.5rem; display: flex; justify-content: space-between;">
+      <button class="action-btn" [routerLink]="'/edit/' + customer._id">Edit</button>{{customer._id}}
+      <button class="action-btn danger" (click)="ngDeleteClick(customer)">Delete</button>
+    </div>
+  </div>
+</div>

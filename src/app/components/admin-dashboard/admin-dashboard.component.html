@@ -1,0 +1,22 @@
+<div class="signup-container">
+  <div class="signup-form">
+    <h2>Customer List</h2>
+
+    <button class="action-btn" [routerLink]="'/create'">Create a new customer</button>
+    <button class="action-btn m-2 danger" (click)="onLogout()">Logout</button>
+
+    <div *ngFor="let item of customers" class="customer-card">
+      <div class="customer-info">
+        <p><strong>Name:</strong> {{ item.name }}</p>
+        <p><strong>Email:</strong> {{ item.email }}</p>
+        <p><strong>Phone:</strong> {{ item.phone }}</p>
+      </div>
+
+      <div class="button-group">
+        <button class="action-btn small" [routerLink]="'/edit/' + item._id">Edit</button>
+        <button class="action-btn small" [routerLink]="'/details/' + item._id">View</button>
+        <button class="action-btn small danger" (click)="ngDeleteClick(item)" >Delete</button>
+      </div>
+    </div>
+  </div>
+</div>

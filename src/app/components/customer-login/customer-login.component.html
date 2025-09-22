@@ -1,0 +1,30 @@
+<div class="signup-container">
+  <form [formGroup]="form" (ngSubmit)="onLogin()" class="signup-form">
+    <h2>Login</h2>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" formControlName="email" required />
+    <div class="error" *ngIf="form.get('email')?.touched && form.get('email')?.invalid">
+      Please enter a valid email.
+    </div>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" formControlName="password" required />
+    <div class="error" *ngIf="form.get('password')?.touched && form.get('password')?.invalid">
+      Password must contain only letters and digits.
+    </div>
+
+    <button type="submit" [disabled]="form.invalid || loading">
+      {{ loading ? 'Logging in...' : 'Login' }}
+    </button>
+
+    <div style="text-align: center; margin-top: 1rem;">
+      <a [routerLink]="'/signin'">Don't have an account? Sign up</a>
+      <p>{{message}}</p>
+    </div>
+  </form>
+    <button (click)="toastrbtn()"> toastr</button>
+    <button (click)="swalbtn()"> Swal</button>
+
+
+</div>

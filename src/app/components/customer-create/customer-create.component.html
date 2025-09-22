@@ -1,0 +1,36 @@
+<button mat-raised-button type="button" [routerLink]="'/customer-list'">Back to the list </button>
+
+<div class="mat-elevation-z2 p-3">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <p>
+            <mat-form-field appearance="outline" class="w-50">
+              <mat-label>Fill form field</mat-label>
+              <input matInput placeholder="Adam" formControlName="name">
+              <mat-icon matSuffix>person</mat-icon>
+            </mat-form-field>
+          </p>
+
+          <p>
+            <mat-form-field appearance="outline" class="w-50">
+              <mat-label>Fill form email</mat-label>
+              <input matInput placeholder="adam@gmail.com" formControlName="email">
+              <mat-icon matSuffix>mail</mat-icon>
+            </mat-form-field>
+          </p>
+
+          <p>
+            <mat-form-field appearance="outline" class="w-50">
+              <mat-label>Fill form phone number</mat-label>
+              <input matInput placeholder="+91 9872346534" formControlName="phone">
+              <mat-icon matSuffix>phone</mat-icon>
+            </mat-form-field>
+          </p>
+          <button mat-raised-button type="submit" [disabled]="form.invalid || loading" color="warn">
+            save
+          </button>
+          
+          <button mat-raised-button type="submit" >
+            Cancel
+          </button>
+    </form>
+</div>

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bellota:wght@400;700&display=swap');
+
+body {
+  font-family: 'Bellota', cursive;
+  background: linear-gradient(135deg, #f9f9f9, #ececec);
+  margin: 0;
+  padding: 0;
+}
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.home-card {
+  background: #fff;
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border: 2px dashed #222;
+}
+
+.home-card h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.home-card p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.actions {
+  margin-top: 2rem;
+}
+
+.actions button {
+  padding: 0.8rem 2rem;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Bellota', cursive;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.actions button:hover {
+  background: #444;
+}
